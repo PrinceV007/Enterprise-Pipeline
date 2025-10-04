@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
+.env/
+*.sqlite3
+
+# IDE/OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Bytecode cache
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Database
+employees.db
+
+# Pytest cache
+.pytest_cache/
+
+# OneDrive artifacts
+*.tmp
+~$*
